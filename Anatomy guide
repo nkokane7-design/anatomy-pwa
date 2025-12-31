@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<title>Human Anatomy</title>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="manifest" href="manifest.json">
+
+<style>
+body { font-family: Arial; background:#f2f2f2; padding:10px; }
+h1 { text-align:center; color:#0d47a1; }
+.box { background:#fff; padding:15px; margin-bottom:10px; border-radius:8px; }
+</style>
+</head>
+
+<body>
+
+<h1>🧠 Human Anatomy</h1>
+
+<div class="box">
+<b>Skeletal System</b><br>
+Skull – Protects brain<br>
+Spine – Supports body
+</div>
+
+<div class="box">
+<b>Muscular System</b><br>
+Biceps – Elbow flexion<br>
+Triceps – Elbow extension
+</div>
+
+<div class="box">
+<b>Nervous System</b><br>
+Brain – Controls body<br>
+C8 Nerve – Finger movement
+</div>
+
+<div class="box">
+⚠️ Educational use only
+</div>
+
+<script>
+if ("serviceWorker" in navigator) {
+  navigator.serviceWorker.register("sw.js");
+}
+</script>
+
+</body>
+</html>
